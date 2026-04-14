@@ -19,7 +19,7 @@ brew install pipenv
 * Clone this repo
 ```
 cd ex-be-equity-management-api-py
-pipenv --python 3.7
+pipenv --python 3.13
 pipenv shell
 pipenv install --dev
 ```
